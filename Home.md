@@ -1,1 +1,1 @@
-Welcome to the RandomMovieFinder wiki!
+Welcome to the React Native Workshop!
