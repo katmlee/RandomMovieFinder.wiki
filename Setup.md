@@ -1,11 +1,11 @@
 These are the list of things you will to have installed on your machine before starting. The setup instructions are for MacOS.
 
-- [Xcode](https://itunes.apple.com/au/app/xcode/id497799835?mt=12) and/or [Android Studio](https://developer.android.com/studio/index.html#mac-bundle) depending on your target mobile platform
+- [Xcode](https://itunes.apple.com/au/app/xcode/id497799835?mt=12) and/or [Android Studio](https://developer.android.com/studio/index.html#mac-bundle) depending on your target mobile platform, preferably both
 - [Homebrew](https://docs.brew.sh/Installation.html)
-- Node
+- Node - we use npm for package dependencies
 
   ```$ brew install node```
-- Watchman
+- Watchman - to watch for file changes and enable hot reload
 
   ```$ brew install watchman```
 - React Native CLI
