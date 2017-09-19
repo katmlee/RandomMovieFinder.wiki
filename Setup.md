@@ -11,4 +11,4 @@ These are the list of things you will to have installed on your machine before s
 - React Native CLI
 
   ```$ npm install -g react-native-cli```
-- A code editor such as [Atom](https://atom.io/download/mac) or [Visual Code](https://code.visualstudio.com/Download). For this workshop we'll use Visual Code.
+- A code editor such as [Atom](https://atom.io/download/mac) or [Visual Studio Code](https://code.visualstudio.com/Download). For this workshop we'll use Visual Studio Code.
