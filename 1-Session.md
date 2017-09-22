@@ -1,5 +1,3 @@
-# Session 1
-
 * Overview about how React Native works under the hood
 * Creating a new React Native project from command line
 * Setting up eslint for your project
